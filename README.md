@@ -9,7 +9,7 @@ TrafficCube is a spatiotemporal traffic analysis platform that seeks to allow AI
 
 ## Development History
 
-Nov 2026: Train, pilot, and validate transparent AI traffic prediction models for future deployment. Natural language summaries of traffic data.<br>
+Nov 2026: Train, pilot, and validate transparent AI traffic prediction models to study or deploy. Natural language summaries of traffic data.<br>
 Oct 2026: Multi-day analysis statistics and visualizations. TAT Volume 3 calibration and alternatives analysis. Demo data upgrades.<br>
 Sep 2026: TAT Volume 3 cluster analysis. Congestion episode screening. Optional customization of X, Y, and Z axis definitions.<br>
 Aug 2026: Ingest, fuse, and visualize multisource traffic data. Assign default color schemes and units of measurement for typical data types.
